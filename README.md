@@ -327,6 +327,7 @@ canvas_project/
 - Math solver is memory-efficient for typical expressions
 - Geometric calculations use minimal memory
 
-## License
 
-This project is open source and available under the MIT License. 
+## 🌐 Live Demo
+👉 https://ananya900.github.io/AI-Powered-MathCalculator/
+
